@@ -1,10 +1,10 @@
 # Boost X — four quote posts for make.fun
 
-![make.fun bounty](https://make.fun/badge/boost-x-daily-20261212-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261212-2000/Zhang-7706/boost-x-entry/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261212-2000/Zhang-7706/boost-x-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261212-2000.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261212-2000/Zhang-7706/boost-x-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261212-2000/Zhang-7706/boost-x-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261212-2000)
 
-Bounty: https://make.fun/bounty/boost-x-daily-20261212-2000
+Bounty: [Boost X daily on make.fun](https://make.fun/bounty/boost-x-daily-20261212-2000)
 
 ## What this entry is
 
